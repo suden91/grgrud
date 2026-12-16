@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-10-22T17:50:21",
+  "source": "eICU-CRD 2.0",
+  "config": {
+    "eicu_dir": "eicu-crd/2.0",
+    "out_path": "model_data_eicu.parquet",
+    "grid_hours": 1,
+    "horizon_hours": 24,
+    "min_age": 18,
+    "min_los_hours": 4.0,
+    "min_grid_offset_hours": 4.0,
+    "chunksize": 2000000,
+    "debug": true
+  },
+  "cohort": {
+    "min_age": 18,
+    "min_los_hours": 4.0,
+    "min_grid_offset_hours": 4.0,
+    "convention": "Harutyunyan 2019 (Sci Data) \u2014 adult-only, single ICU stay per hospital admission; input time series kept from ICU admission (hour 0), with the death label masked (mask_death_valid_aligned=0) on rows whose prediction-window start (next_start_hr) < min_grid_offset_hours after admission"
+  },
+  "label": {
+    "definition": "y_death_nextgrid = 1 iff death_hr is in [next_start_hr, next_end_hr). scope='in_hospital' (death_hr = hospitaldischargeoffset/60 when hospitaldischargestatus='Expired', falling back to unitdischargeoffset/60 when needed).",
+    "scope": "in_hospital"
+  },
+  "stats": {
+    "rows": 9350785,
+    "cols": 59,
+    "stays": 135705,
+    "mortality_rate": 0.07219336059835672
+  },
+  "columns_catalog": {
+    "n_cols_total": 59,
+    "groups": {
+      "id": [
+        "stay_id",
+        "grid"
+      ],
+      "time": [],
+      "label": [
+        "y_death_nextgrid"
+      ],
+      "label_aux": [
+        "icu_los_hours"
+      ],
+      "vitals_last": [
+        "vs_sbp_last",
+        "vs_dbp_last",
+        "vs_map_last",
+        "vs_hr_last",
+        "vs_rr_last",
+        "vs_spo2_last",
+        "vs_temp_last",
+        "vs_fio2_last",
+        "vs_gcs_last"
+      ],
+      "vitals_obs": [
+        "vs_sbp_obs",
+        "vs_dbp_obs",
+        "vs_map_obs",
+        "vs_hr_obs",
+        "vs_rr_obs",
+        "vs_spo2_obs",
+        "vs_temp_obs",
+        "vs_fio2_obs",
+        "vs_gcs_obs"
+      ],
+      "vitals_missing": [
+        "vs_sbp_missing",
+        "vs_dbp_missing",
+        "vs_map_missing",
+        "vs_hr_missing",
+        "vs_rr_missing",
+        "vs_spo2_missing",
+        "vs_temp_missing",
+        "vs_fio2_missing",
+        "vs_gcs_missing"
+      ],
+      "labs_last": [
+        "lb_lactate_last",
+        "lb_creatinine_last",
+        "lb_bilirubin_last",
+        "lb_wbc_last",
+        "lb_ph_last",
+        "lb_pao2_last",
+        "lb_platelet_last"
+      ],
+      "labs_obs": [
+        "lb_lactate_obs",
+        "lb_creatinine_obs",
+        "lb_bilirubin_obs",
+        "lb_wbc_obs",
+        "lb_ph_obs",
+        "lb_pao2_obs",
+        "lb_platelet_obs"
+      ],
+      "labs_missing": [
+        "lb_lactate_missing",
+        "lb_creatinine_missing",
+        "lb_bilirubin_missing",
+        "lb_wbc_missing",
+        "lb_ph_missing",
+        "lb_pao2_missing",
+        "lb_platelet_missing"
+      ],
+      "interventions_input": [],
+      "interventions_procedure": [],
+      "static_categorical": [
+        "gender",
+        "ethnicity"
+      ],
+      "static_numeric": [
+        "age",
+        "hospitalid",
+        "mask_death_valid_aligned",
+        "time_mask",
+        "u__hours_since_admit"
+      ],
+      "other": []
+    },
+    "counts": {
+      "id": 2,
+      "time": 0,
+      "label": 1,
+      "label_aux": 1,
+      "vitals_last": 9,
+      "vitals_obs": 9,
+      "vitals_missing": 9,
+      "labs_last": 7,
+      "labs_obs": 7,
+      "labs_missing": 7,
+      "interventions_input": 0,
+      "interventions_procedure": 0,
+      "static_categorical": 2,
+      "static_numeric": 5,
+      "other": 0
+    },
+    "dtypes": {
+      "stay_id": "int64",
+      "grid": "int32",
+      "age": "float64",
+      "gender": "object",
+      "ethnicity": "object",
+      "icu_los_hours": "float64",
+      "hospitalid": "int64",
+      "y_death_nextgrid": "int8",
+      "mask_death_valid_aligned": "int8",
+      "time_mask": "int8",
+      "u__hours_since_admit": "float32",
+      "vs_sbp_last": "float32",
+      "vs_sbp_obs": "int8",
+      "vs_sbp_missing": "int8",
+      "vs_dbp_last": "float32",
+      "vs_dbp_obs": "int8",
+      "vs_dbp_missing": "int8",
+      "vs_map_last": "float32",
+      "vs_map_obs": "int8",
+      "vs_map_missing": "int8",
+      "vs_hr_last": "float32",
+      "vs_hr_obs": "int8",
+      "vs_hr_missing": "int8",
+      "vs_rr_last": "float32",
+      "vs_rr_obs": "int8",
+      "vs_rr_missing": "int8",
+      "vs_spo2_last": "float32",
+      "vs_spo2_obs": "int8",
+      "vs_spo2_missing": "int8",
+      "vs_temp_last": "float32",
+      "vs_temp_obs": "int8",
+      "vs_temp_missing": "int8",
+      "vs_fio2_last": "float32",
+      "vs_fio2_obs": "int8",
+      "vs_fio2_missing": "int8",
+      "vs_gcs_last": "float32",
+      "vs_gcs_obs": "int8",
+      "vs_gcs_missing": "int8",
+      "lb_lactate_last": "float32",
+      "lb_lactate_obs": "int8",
+      "lb_lactate_missing": "int8",
+      "lb_creatinine_last": "float32",
+      "lb_creatinine_obs": "int8",
+      "lb_creatinine_missing": "int8",
+      "lb_bilirubin_last": "float32",
+      "lb_bilirubin_obs": "int8",
+      "lb_bilirubin_missing": "int8",
+      "lb_wbc_last": "float32",
+      "lb_wbc_obs": "int8",
+      "lb_wbc_missing": "int8",
+      "lb_ph_last": "float32",
+      "lb_ph_obs": "int8",
+      "lb_ph_missing": "int8",
+      "lb_pao2_last": "float32",
+      "lb_pao2_obs": "int8",
+      "lb_pao2_missing": "int8",
+      "lb_platelet_last": "float32",
+      "lb_platelet_obs": "int8",
+      "lb_platelet_missing": "int8"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "lr": 0.0003,
+  "enc_hidden": 128,
+  "fuse_hidden": 128,
+  "z_dim": 8,
+  "trans_hidden": 128,
+  "dec_hidden": 32
+}

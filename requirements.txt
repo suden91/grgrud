@@ -1,0 +1,22 @@
+# Runtime dependencies for GR-GRU-D (ICU 24h mortality, timepoint prediction).
+#
+# Versions are pinned to the environment that produced the reported results
+# (Python 3.11.15; README section 6; full `pip freeze` in requirements_lock.txt).
+#
+# CPU-only smoke tests (python <model>.py --smoke via ./run_pipeline.sh smoke) need torch + numpy only.
+# The full pipeline (data build, export, plots) additionally needs the rest.
+#
+# torch is pinned to the CUDA 12.8 build used for training. For a CPU-only
+# install (smoke tests, metrics/compare stages) use plain `torch==2.8.0`:
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+numpy==2.4.4
+pandas==2.3.2         # data pipeline, prediction parquet handling
+pyarrow==22.0.0       # parquet I/O
+scikit-learn==1.7.1   # AUROC / AUPRC / Brier, calibration, stratified splits
+optuna==4.5.0         # hyperparameter search (arch/optim only; loss protocol is fixed)
+joblib==1.5.3         # parallel bootstrap
+matplotlib==3.11.0    # figures
+scipy==1.17.1           # Wilcoxon (hospital_strata_eval.py), paired t-tests (sim_test.py)

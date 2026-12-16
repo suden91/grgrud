@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-10-22T17:35:20",
+  "source": "MIMIC-IV-3.1",
+  "config": {
+    "mimic_iv_dir": "mimiciv/3.1",
+    "out_path": "model_data_mimic4.parquet",
+    "grid_hours": 1,
+    "horizon_hours": 24,
+    "min_age": 18,
+    "min_los_hours": 4.0,
+    "min_grid_offset_hours": 4.0,
+    "max_age_cap": 90.0,
+    "chunksize": 2000000,
+    "debug": true,
+    "itemid_map": "itemid_map_mimic4.json"
+  },
+  "cohort": {
+    "min_age": 18,
+    "min_los_hours": 4.0,
+    "min_grid_offset_hours": 4.0,
+    "convention": "Harutyunyan 2019 (Sci Data) \u2014 adult-only, single-stay hadm, no ICU transfers; input time series kept from ICU admission (hour 0), with the death label masked (mask_death_valid_aligned=0) on rows whose prediction-window start (next_start_hr) < min_grid_offset_hours after admission"
+  },
+  "label": {
+    "definition": "y_death_nextgrid = 1 iff death_hr_inhosp is in [next_start_hr, next_end_hr). death_hr_inhosp is derived from admissions.deathtime; scope='in_hospital' (Harutyunyan-original, includes post-ICU in-hospital deaths).",
+    "scope": "in_hospital"
+  },
+  "stats": {
+    "rows": 5400969,
+    "cols": 62,
+    "stays": 71630,
+    "mortality_rate": 0.07965936060309926
+  },
+  "columns_catalog": {
+    "n_cols_total": 62,
+    "groups": {
+      "id": [
+        "subject_id",
+        "hadm_id",
+        "stay_id",
+        "grid",
+        "hr"
+      ],
+      "time": [
+        "baseline_time"
+      ],
+      "label": [
+        "y_death_nextgrid"
+      ],
+      "label_aux": [
+        "icu_los_hours"
+      ],
+      "vitals_last": [
+        "vs_dbp_last",
+        "vs_fio2_last",
+        "vs_hr_last",
+        "vs_map_last",
+        "vs_rr_last",
+        "vs_sbp_last",
+        "vs_spo2_last",
+        "vs_temp_last",
+        "vs_gcs_last"
+      ],
+      "vitals_obs": [
+        "vs_dbp_obs",
+        "vs_fio2_obs",
+        "vs_hr_obs",
+        "vs_map_obs",
+        "vs_rr_obs",
+        "vs_sbp_obs",
+        "vs_spo2_obs",
+        "vs_temp_obs",
+        "vs_gcs_obs"
+      ],
+      "vitals_missing": [
+        "vs_dbp_missing",
+        "vs_fio2_missing",
+        "vs_hr_missing",
+        "vs_map_missing",
+        "vs_rr_missing",
+        "vs_sbp_missing",
+        "vs_spo2_missing",
+        "vs_temp_missing",
+        "vs_gcs_missing"
+      ],
+      "labs_last": [
+        "lb_bilirubin_last",
+        "lb_creatinine_last",
+        "lb_lactate_last",
+        "lb_pao2_last",
+        "lb_ph_last",
+        "lb_platelet_last",
+        "lb_wbc_last"
+      ],
+      "labs_obs": [
+        "lb_bilirubin_obs",
+        "lb_creatinine_obs",
+        "lb_lactate_obs",
+        "lb_pao2_obs",
+        "lb_ph_obs",
+        "lb_platelet_obs",
+        "lb_wbc_obs"
+      ],
+      "labs_missing": [
+        "lb_bilirubin_missing",
+        "lb_creatinine_missing",
+        "lb_lactate_missing",
+        "lb_pao2_missing",
+        "lb_ph_missing",
+        "lb_platelet_missing",
+        "lb_wbc_missing"
+      ],
+      "interventions_input": [],
+      "interventions_procedure": [],
+      "static_categorical": [
+        "race",
+        "gender"
+      ],
+      "static_numeric": [
+        "age",
+        "mask_death_valid_aligned",
+        "time_mask",
+        "u__hours_since_admit"
+      ],
+      "other": []
+    },
+    "counts": {
+      "id": 5,
+      "time": 1,
+      "label": 1,
+      "label_aux": 1,
+      "vitals_last": 9,
+      "vitals_obs": 9,
+      "vitals_missing": 9,
+      "labs_last": 7,
+      "labs_obs": 7,
+      "labs_missing": 7,
+      "interventions_input": 0,
+      "interventions_procedure": 0,
+      "static_categorical": 2,
+      "static_numeric": 4,
+      "other": 0
+    },
+    "dtypes": {
+      "subject_id": "int64",
+      "hadm_id": "int64",
+      "stay_id": "int64",
+      "baseline_time": "datetime64[ns]",
+      "icu_los_hours": "float64",
+      "age": "int64",
+      "grid": "int64",
+      "hr": "int64",
+      "y_death_nextgrid": "int8",
+      "mask_death_valid_aligned": "int8",
+      "time_mask": "int8",
+      "race": "object",
+      "gender": "object",
+      "vs_dbp_last": "float64",
+      "vs_fio2_last": "float64",
+      "vs_hr_last": "float64",
+      "vs_map_last": "float64",
+      "vs_rr_last": "float64",
+      "vs_sbp_last": "float64",
+      "vs_spo2_last": "float64",
+      "vs_temp_last": "float64",
+      "vs_dbp_obs": "int8",
+      "vs_fio2_obs": "int8",
+      "vs_hr_obs": "int8",
+      "vs_map_obs": "int8",
+      "vs_rr_obs": "int8",
+      "vs_sbp_obs": "int8",
+      "vs_spo2_obs": "int8",
+      "vs_temp_obs": "int8",
+      "vs_dbp_missing": "int8",
+      "vs_fio2_missing": "int8",
+      "vs_hr_missing": "int8",
+      "vs_map_missing": "int8",
+      "vs_rr_missing": "int8",
+      "vs_sbp_missing": "int8",
+      "vs_spo2_missing": "int8",
+      "vs_temp_missing": "int8",
+      "vs_gcs_last": "float32",
+      "vs_gcs_obs": "int8",
+      "vs_gcs_missing": "int8",
+      "lb_bilirubin_last": "float64",
+      "lb_creatinine_last": "float64",
+      "lb_lactate_last": "float64",
+      "lb_pao2_last": "float64",
+      "lb_ph_last": "float64",
+      "lb_platelet_last": "float64",
+      "lb_wbc_last": "float64",
+      "lb_bilirubin_obs": "int8",
+      "lb_creatinine_obs": "int8",
+      "lb_lactate_obs": "int8",
+      "lb_pao2_obs": "int8",
+      "lb_ph_obs": "int8",
+      "lb_platelet_obs": "int8",
+      "lb_wbc_obs": "int8",
+      "lb_bilirubin_missing": "int8",
+      "lb_creatinine_missing": "int8",
+      "lb_lactate_missing": "int8",
+      "lb_pao2_missing": "int8",
+      "lb_ph_missing": "int8",
+      "lb_platelet_missing": "int8",
+      "lb_wbc_missing": "int8",
+      "u__hours_since_admit": "float32"
+    }
+  },
+  "note": "NO-LOCF; NO-carry-forward; observations only (no treatment features); cohort-based grid (no SOFA); Harutyunyan-style cohort definition",
+  "itemid_map": {
+    "path": "itemid_map_mimic4.json",
+    "sha256": "45122145338a6a17d70286dc298c3c871c800e8f300d17064a4774cfe5e0a3bd",
+    "channels": {
+      "vitals": {
+        "hr": [
+          220045
+        ],
+        "rr": [
+          220210
+        ],
+        "spo2": [
+          220277
+        ],
+        "temp": [
+          223761,
+          223762
+        ],
+        "sbp": [
+          220050,
+          220179,
+          224167,
+          227243
+        ],
+        "dbp": [
+          220051,
+          220180,
+          224643,
+          227242
+        ],
+        "map": [
+          220052,
+          220181
+        ],
+        "fio2": [
+          223835
+        ],
+        "gcs_eye": [
+          220739
+        ],
+        "gcs_motor": [
+          223901
+        ],
+        "gcs_verbal": [
+          223900
+        ]
+      },
+      "chart_labs": {
+        "ph": [
+          223830
+        ],
+        "pao2": [
+          220224
+        ]
+      },
+      "labs": {
+        "lactate": [
+          50813,
+          52442,
+          53154
+        ],
+        "creatinine": [
+          50912,
+          52024,
+          52546
+        ],
+        "bilirubin": [
+          50885,
+          53089
+        ],
+        "wbc": [
+          51300,
+          51301,
+          51755,
+          51756
+        ],
+        "platelet": [
+          51265,
+          53189
+        ]
+      }
+    },
+    "source_table": {
+      "vs_hr": "chartevents",
+      "vs_rr": "chartevents",
+      "vs_spo2": "chartevents",
+      "vs_temp": "chartevents",
+      "vs_sbp": "chartevents",
+      "vs_dbp": "chartevents",
+      "vs_map": "chartevents",
+      "vs_fio2": "chartevents",
+      "vs_gcs_eye": "chartevents",
+      "vs_gcs_motor": "chartevents",
+      "vs_gcs_verbal": "chartevents",
+      "lb_ph": "chartevents",
+      "lb_pao2": "chartevents",
+      "lb_lactate": "labevents",
+      "lb_creatinine": "labevents",
+      "lb_bilirubin": "labevents",
+      "lb_wbc": "labevents",
+      "lb_platelet": "labevents"
+    }
+  }
+}

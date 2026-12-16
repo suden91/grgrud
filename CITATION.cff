@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis below."
+title: "GR-GRU-D: generative regularization for time-resolved ICU mortality prediction"
+type: software
+version: "2.2"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/suden91/grgrud"
+authors:
+  - family-names: Lim
+    given-names: Kyeong muk
+preferred-citation:
+  type: thesis
+  title: "Time-Resolved ICU Mortality Risk Prediction Based on a Recurrent Network with a Generative Auxiliary Loss"
+  authors:
+    - family-names: Lim
+      given-names: Kyeong muk
+  thesis-type: "Master's thesis"
+  institution:
+    name: "Chungnam National University"
+  year: 2027

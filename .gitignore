@@ -1,0 +1,45 @@
+# Credentialed PhysioNet data and anything derived from it must never be committed
+eicu-crd/
+mimiciv/
+*.parquet
+*.csv
+*.csv.gz
+*.feather
+*.npz
+*.npy
+preds/
+folds/
+
+# results, weights, archives (released separately, see README)
+artifacts_v2/
+artifacts*/
+release_v2.*/
+*.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.db
+figs/
+paper/
+
+# logs and local server files
+*.log
+logs_v22/
+diag_recon/
+run_01_data.log
+server_state_*.txt
+code_v22_1025.sha256
+collect_server_state.sh
+export_timepoint_predictions_lbfgs_backup.py
+
+# Python / editors
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/

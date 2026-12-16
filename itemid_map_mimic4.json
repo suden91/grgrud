@@ -1,0 +1,2075 @@
+{
+  "vitals": {
+    "hr": [
+      {
+        "itemid": 220045,
+        "label": "Heart Rate",
+        "category": "Routine Vital Signs",
+        "unitname": "bpm",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bHeart Rate\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 8752069,
+        "n_valuenum": 8752069,
+        "p01": 49.0,
+        "median": 85.0,
+        "p99": 135.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 220046,
+        "label": "Heart rate Alarm - High",
+        "category": "Alarms",
+        "unitname": "bpm",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bHeart Rate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "alarm/limit/setting label",
+        "n_rows": 843381,
+        "n_valuenum": 843381,
+        "p01": 100.0,
+        "median": 130.0,
+        "p99": 160.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 220047,
+        "label": "Heart Rate Alarm - Low",
+        "category": "Alarms",
+        "unitname": "bpm",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bHeart Rate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "alarm/limit/setting label",
+        "n_rows": 843694,
+        "n_valuenum": 843694,
+        "p01": 40.0,
+        "median": 50.0,
+        "p99": 60.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      }
+    ],
+    "rr": [
+      {
+        "itemid": 220210,
+        "label": "Respiratory Rate",
+        "category": "Respiratory",
+        "unitname": "insp/min",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bRespiratory Rate\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 8636655,
+        "n_valuenum": 8636655,
+        "p01": 8.0,
+        "median": 19.0,
+        "p99": 37.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 224688,
+        "label": "Respiratory Rate (Set)",
+        "category": "Respiratory",
+        "unitname": "insp/min",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bRespiratory Rate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "alarm/limit/setting label",
+        "n_rows": 452923,
+        "n_valuenum": 452923,
+        "p01": 8.0,
+        "median": 18.0,
+        "p99": 35.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 224689,
+        "label": "Respiratory Rate (spontaneous)",
+        "category": "Respiratory",
+        "unitname": "insp/min",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bRespiratory Rate\\b"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "respiratory-rate variant / arterial saturation",
+        "n_rows": 787221,
+        "n_valuenum": 787221,
+        "p01": 0.0,
+        "median": 9.0,
+        "p99": 37.0,
+        "quantiles_from": "uniform sample of 200,000"
+      },
+      {
+        "itemid": 224690,
+        "label": "Respiratory Rate (Total)",
+        "category": "Respiratory",
+        "unitname": "insp/min",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bRespiratory Rate\\b"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "respiratory-rate variant / arterial saturation",
+        "n_rows": 753531,
+        "n_valuenum": 753531,
+        "p01": 9.0,
+        "median": 20.0,
+        "p99": 38.0,
+        "quantiles_from": "uniform sample of 200,000"
+      }
+    ],
+    "spo2": [
+      {
+        "itemid": 220227,
+        "label": "Arterial O2 Saturation",
+        "category": "Labs",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "respiratory-rate variant / arterial saturation",
+        "n_rows": 119101,
+        "n_valuenum": 119101,
+        "p01": 80.0,
+        "median": 96.0,
+        "p99": 99.0,
+        "quantiles_from": "all values"
+      },
+      {
+        "itemid": 220277,
+        "label": "O2 saturation pulseoxymetry",
+        "category": "Respiratory",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "keep",
+        "n_rows": 8567015,
+        "n_valuenum": 8567015,
+        "p01": 87.0,
+        "median": 97.0,
+        "p99": 100.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 223769,
+        "label": "O2 Saturation Pulseoxymetry Alarm - High",
+        "category": "Alarms",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "reason": "alarm/limit/setting label",
+        "n_rows": 833500,
+        "n_valuenum": 833500,
+        "p01": 100.0,
+        "median": 100.0,
+        "p99": 100.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 223770,
+        "label": "O2 Saturation Pulseoxymetry Alarm - Low",
+        "category": "Alarms",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "reason": "alarm/limit/setting label",
+        "n_rows": 837962,
+        "n_valuenum": 837962,
+        "p01": 87.0,
+        "median": 92.0,
+        "p99": 93.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 226253,
+        "label": "SpO2 Desat Limit",
+        "category": "Alarms",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bSpO2\\b"
+        ],
+        "decision": "exclude",
+        "reason": "alarm/limit/setting label",
+        "n_rows": 810687,
+        "n_valuenum": 810687,
+        "p01": 85.0,
+        "median": 85.0,
+        "p99": 90.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 226860,
+        "label": "RA %O2 Saturation (PA Line)",
+        "category": "PA Line Insertion",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 226861,
+        "label": "ART %O2 saturation (PA Line)",
+        "category": "PA Line Insertion",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 226862,
+        "label": "PA %O2 Saturation (PA Line)",
+        "category": "PA Line Insertion",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 226863,
+        "label": "PVR %O2 Saturation (PA Line)",
+        "category": "PA Line Insertion",
+        "unitname": "dynes*sec/cm5",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 226865,
+        "label": "SVR %O2 Saturation (PA Line)",
+        "category": "PA Line Insertion",
+        "unitname": "dynes*sec/cm5",
+        "param_type": "Numeric",
+        "matched": [
+          "O2 Saturation"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 229862,
+        "label": "Forehead SpO2 Sensor in Place",
+        "category": "Routine Vital Signs",
+        "unitname": "",
+        "param_type": "Checkbox",
+        "matched": [
+          "\\bSpO2\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 1169,
+        "n_valuenum": 1169,
+        "p01": 0.0,
+        "median": 1.0,
+        "p99": 1.0,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "temp": [
+      {
+        "itemid": 223761,
+        "label": "Temperature Fahrenheit",
+        "category": "Routine Vital Signs",
+        "unitname": "°F",
+        "param_type": "Numeric",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "keep",
+        "n_rows": 2055040,
+        "n_valuenum": 2055040,
+        "p01": 96.0,
+        "median": 98.4000015258789,
+        "p99": 102.19999694824219,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 223762,
+        "label": "Temperature Celsius",
+        "category": "Routine Vital Signs",
+        "unitname": "°C",
+        "param_type": "Numeric",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "keep",
+        "n_rows": 394843,
+        "n_valuenum": 394843,
+        "p01": 34.0,
+        "median": 37.0,
+        "p99": 39.099998474121094,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 224027,
+        "label": "Skin Temperature",
+        "category": "Skin - Assessment",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "temperature item without valuenum (param_type=Text)",
+        "n_rows": 1256749,
+        "n_valuenum": 0
+      },
+      {
+        "itemid": 224642,
+        "label": "Temperature Site",
+        "category": "Routine Vital Signs",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "temperature item without valuenum (param_type=Text)",
+        "n_rows": 2500193,
+        "n_valuenum": 0
+      },
+      {
+        "itemid": 224674,
+        "label": "Changes in Temperature",
+        "category": "Toxicology",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "temperature item without valuenum (param_type=Text)",
+        "n_rows": 2046,
+        "n_valuenum": 2046,
+        "p01": 0.0,
+        "median": 0.0,
+        "p99": 2.0,
+        "quantiles_from": "all values"
+      },
+      {
+        "itemid": 226329,
+        "label": "Blood Temperature CCO (C)",
+        "category": "Routine Vital Signs",
+        "unitname": "°C",
+        "param_type": "Numeric",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "n_rows": 174409,
+        "n_valuenum": 174409,
+        "p01": 34.79999923706055,
+        "median": 37.099998474121094,
+        "p99": 38.79999923706055,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 227054,
+        "label": "TemperatureF_ApacheIV",
+        "category": "Scores - APACHE IV (2)",
+        "unitname": "°F",
+        "param_type": "Numeric",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "n_rows": 7,
+        "n_valuenum": 7,
+        "p01": 96.0,
+        "median": 100.5999984741211,
+        "p99": 103.53999847412109,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 228242,
+        "label": "Pt. Temperature (BG) (SOFT)",
+        "category": "Labs",
+        "unitname": "",
+        "param_type": "Numeric",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 229236,
+        "label": "Cerebral Temperature (C)",
+        "category": "Hemodynamics",
+        "unitname": "°C",
+        "param_type": "Numeric",
+        "matched": [
+          "Temperature"
+        ],
+        "decision": "exclude",
+        "n_rows": 3924,
+        "n_valuenum": 3924,
+        "p01": 34.29999923706055,
+        "median": 37.20000076293945,
+        "p99": 38.69080055236817,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "sbp": [
+      {
+        "itemid": 220050,
+        "label": "Arterial Blood Pressure systolic",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure systolic"
+        ],
+        "decision": "keep",
+        "n_rows": 3087686,
+        "n_valuenum": 3087686,
+        "p01": 71.0,
+        "median": 116.0,
+        "p99": 183.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 220179,
+        "label": "Non Invasive Blood Pressure systolic",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure systolic"
+        ],
+        "decision": "keep",
+        "n_rows": 5378740,
+        "n_valuenum": 5378740,
+        "p01": 77.0,
+        "median": 117.0,
+        "p99": 178.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 224167,
+        "label": "Manual Blood Pressure Systolic Left",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure systolic"
+        ],
+        "decision": "keep",
+        "n_rows": 1544,
+        "n_valuenum": 1544,
+        "p01": 70.0,
+        "median": 116.5,
+        "p99": 199.13999999999987,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 227243,
+        "label": "Manual Blood Pressure Systolic Right",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure systolic"
+        ],
+        "decision": "keep",
+        "n_rows": 1255,
+        "n_valuenum": 1255,
+        "p01": 66.16,
+        "median": 120.0,
+        "p99": 191.92000000000007,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "dbp": [
+      {
+        "itemid": 220051,
+        "label": "Arterial Blood Pressure diastolic",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure diastolic"
+        ],
+        "decision": "keep",
+        "n_rows": 3087261,
+        "n_valuenum": 3087261,
+        "p01": 34.0,
+        "median": 57.0,
+        "p99": 98.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 220180,
+        "label": "Non Invasive Blood Pressure diastolic",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure diastolic"
+        ],
+        "decision": "keep",
+        "n_rows": 5377689,
+        "n_valuenum": 5377689,
+        "p01": 35.0,
+        "median": 64.0,
+        "p99": 110.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 224643,
+        "label": "Manual Blood Pressure Diastolic Left",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure diastolic"
+        ],
+        "decision": "keep",
+        "n_rows": 1436,
+        "n_valuenum": 1436,
+        "p01": 35.0,
+        "median": 62.0,
+        "p99": 105.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 227242,
+        "label": "Manual Blood Pressure Diastolic Right",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure diastolic"
+        ],
+        "decision": "keep",
+        "n_rows": 1158,
+        "n_valuenum": 1158,
+        "p01": 33.57,
+        "median": 64.0,
+        "p99": 101.86000000000013,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "map": [
+      {
+        "itemid": 220052,
+        "label": "Arterial Blood Pressure mean",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure mean"
+        ],
+        "decision": "keep",
+        "n_rows": 3096934,
+        "n_valuenum": 3096934,
+        "p01": 48.0,
+        "median": 76.0,
+        "p99": 127.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 220181,
+        "label": "Non Invasive Blood Pressure mean",
+        "category": "Routine Vital Signs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Blood Pressure mean"
+        ],
+        "decision": "keep",
+        "n_rows": 5372922,
+        "n_valuenum": 5372922,
+        "p01": 48.0,
+        "median": 78.0,
+        "p99": 123.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 228872,
+        "label": "HM II- Mean BP",
+        "category": "Hemodynamics",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bMean BP\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 3939,
+        "n_valuenum": 3939,
+        "p01": 57.0,
+        "median": 74.0,
+        "p99": 94.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 229827,
+        "label": "Mean BP (VAD)",
+        "category": "Durable VAD",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bMean BP\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 8924,
+        "n_valuenum": 8924,
+        "p01": 59.0,
+        "median": 74.0,
+        "p99": 96.0,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "fio2": [
+      {
+        "itemid": 223835,
+        "label": "Inspired O2 Fraction",
+        "category": "Respiratory",
+        "unitname": "",
+        "param_type": "Numeric",
+        "matched": [
+          "Inspired O2 Fraction"
+        ],
+        "decision": "keep",
+        "n_rows": 1144289,
+        "n_valuenum": 1144289,
+        "p01": 28.0,
+        "median": 40.0,
+        "p99": 100.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 229238,
+        "label": "FiO2 Challenge",
+        "category": "Hemodynamics",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "\\bFiO2\\b"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "FiO2 variant",
+        "n_rows": 192,
+        "n_valuenum": 0
+      },
+      {
+        "itemid": 229239,
+        "label": "FiO2 Challenge Result",
+        "category": "Hemodynamics",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "\\bFiO2\\b"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "FiO2 variant",
+        "n_rows": 164,
+        "n_valuenum": 0
+      },
+      {
+        "itemid": 229280,
+        "label": "FiO2 (ECMO)",
+        "category": "ECMO",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bFiO2\\b"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "FiO2 variant",
+        "n_rows": 26636,
+        "n_valuenum": 26636,
+        "p01": 21.0,
+        "median": 100.0,
+        "p99": 100.0,
+        "quantiles_from": "all values"
+      },
+      {
+        "itemid": 229841,
+        "label": "FiO2 (CH)",
+        "category": "ECMO",
+        "unitname": "%",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bFiO2\\b"
+        ],
+        "decision": "exclude",
+        "review": false,
+        "review_reason": "FiO2 variant",
+        "n_rows": 4201,
+        "n_valuenum": 4201,
+        "p01": 21.0,
+        "median": 100.0,
+        "p99": 100.0,
+        "quantiles_from": "all values"
+      }
+    ],
+    "gcs_eye": [
+      {
+        "itemid": 220739,
+        "label": "GCS - Eye Opening",
+        "category": "Neurological",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Eye"
+        ],
+        "decision": "keep",
+        "n_rows": 2209510,
+        "n_valuenum": 2209510,
+        "p01": 1.0,
+        "median": 4.0,
+        "p99": 4.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 226756,
+        "label": "GCSEyeApacheIIValue",
+        "category": "Scores - APACHE II",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Eye"
+        ],
+        "decision": "exclude",
+        "n_rows": 18,
+        "n_valuenum": 18,
+        "p01": 1.0,
+        "median": 2.0,
+        "p99": 4.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 227011,
+        "label": "GCSEye_ApacheIV",
+        "category": "Scores - APACHE IV (2)",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Eye"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      }
+    ],
+    "gcs_motor": [
+      {
+        "itemid": 223901,
+        "label": "GCS - Motor Response",
+        "category": "Neurological",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Motor"
+        ],
+        "decision": "keep",
+        "n_rows": 2199619,
+        "n_valuenum": 2199619,
+        "p01": 1.0,
+        "median": 6.0,
+        "p99": 6.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 226757,
+        "label": "GCSMotorApacheIIValue",
+        "category": "Scores - APACHE II",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Motor"
+        ],
+        "decision": "exclude",
+        "n_rows": 18,
+        "n_valuenum": 18,
+        "p01": 1.0,
+        "median": 4.5,
+        "p99": 6.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 227012,
+        "label": "GCSMotor_ApacheIV",
+        "category": "Scores - APACHE IV (2)",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Motor"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      }
+    ],
+    "gcs_verbal": [
+      {
+        "itemid": 223900,
+        "label": "GCS - Verbal Response",
+        "category": "Neurological",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Verbal"
+        ],
+        "decision": "keep",
+        "n_rows": 2205121,
+        "n_valuenum": 2205121,
+        "p01": 1.0,
+        "median": 4.0,
+        "p99": 5.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 226758,
+        "label": "GCSVerbalApacheIIValue",
+        "category": "Scores - APACHE II",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Verbal"
+        ],
+        "decision": "exclude",
+        "n_rows": 18,
+        "n_valuenum": 18,
+        "p01": 1.0,
+        "median": 1.5,
+        "p99": 5.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 227014,
+        "label": "GCSVerbal_ApacheIV",
+        "category": "Scores - APACHE IV (2)",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Verbal"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 228112,
+        "label": "GCSVerbalApacheIIValue (intubated)",
+        "category": "Scores - APACHE II",
+        "unitname": "",
+        "param_type": "Text",
+        "matched": [
+          "GCS.*Verbal"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      }
+    ]
+  },
+  "chart_labs": {
+    "ph": [
+      {
+        "itemid": 220274,
+        "label": "PH (Venous)",
+        "category": "Labs",
+        "unitname": "",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bPH \\(Venous\\)"
+        ],
+        "decision": "exclude",
+        "reason": "venous",
+        "n_rows": 90350,
+        "n_valuenum": 90350,
+        "p01": 7.070000171661377,
+        "median": 7.369999885559082,
+        "p99": 7.53000020980835,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 223830,
+        "label": "PH (Arterial)",
+        "category": "Labs",
+        "unitname": "",
+        "param_type": "Numeric",
+        "matched": [
+          "\\bPH \\(Arterial\\)"
+        ],
+        "decision": "keep",
+        "n_rows": 432459,
+        "n_valuenum": 432459,
+        "p01": 7.099999904632568,
+        "median": 7.389999866485596,
+        "p99": 7.539999961853027,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      }
+    ],
+    "pao2": [
+      {
+        "itemid": 220224,
+        "label": "Arterial O2 pressure",
+        "category": "Labs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Arterial O2 pressure"
+        ],
+        "decision": "keep",
+        "n_rows": 420333,
+        "n_valuenum": 420333,
+        "p01": 51.0,
+        "median": 108.0,
+        "p99": 441.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 226063,
+        "label": "Venous O2 Pressure",
+        "category": "Labs",
+        "unitname": "mmHg",
+        "param_type": "Numeric",
+        "matched": [
+          "Venous O2 Pressure"
+        ],
+        "decision": "exclude",
+        "reason": "venous",
+        "n_rows": 74173,
+        "n_valuenum": 74173,
+        "p01": 21.0,
+        "median": 44.0,
+        "p99": 212.0,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ]
+  },
+  "labs": {
+    "lactate": [
+      {
+        "itemid": 50813,
+        "label": "Lactate",
+        "fluid": "Blood",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 670016,
+        "n_valuenum": 669697,
+        "p01": 0.6000000238418579,
+        "median": 1.7000000476837158,
+        "p99": 12.399999618530273,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 50843,
+        "label": "Lactate Dehydrogenase, Ascites",
+        "fluid": "Ascites",
+        "category": "Chemistry",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Ascites",
+        "n_rows": 4877,
+        "n_valuenum": 4862,
+        "p01": 22.0,
+        "median": 81.0,
+        "p99": 5101.680000000037,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 50954,
+        "label": "Lactate Dehydrogenase (LD)",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 648428,
+        "n_valuenum": 648289,
+        "p01": 109.0,
+        "median": 231.0,
+        "p99": 2350.0100000000093,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51054,
+        "label": "Lactate Dehydrogenase, Pleural",
+        "fluid": "Pleural",
+        "category": "Chemistry",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Pleural",
+        "n_rows": 9821,
+        "n_valuenum": 9802,
+        "p01": 41.0,
+        "median": 185.0,
+        "p99": 9680.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51795,
+        "label": "Lactate Dehydrogenase, CSF",
+        "fluid": "Cerebrospinal Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Cerebrospinal Fluid",
+        "n_rows": 2628,
+        "n_valuenum": 2595,
+        "p01": 6.0,
+        "median": 23.0,
+        "p99": 284.05999999999995,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51944,
+        "label": "Lactate Dehydrogenase, Stool",
+        "fluid": "Stool",
+        "category": "Chemistry",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Stool",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 52442,
+        "label": "Lactate",
+        "fluid": "Blood",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 53154,
+        "label": "Lactate",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bLactate\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 104,
+        "n_valuenum": 101,
+        "p01": 0.4000000059604645,
+        "median": 1.149999976158142,
+        "p99": 3.799999952316284,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "creatinine": [
+      {
+        "itemid": 50841,
+        "label": "Creatinine, Ascites",
+        "fluid": "Ascites",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Ascites",
+        "n_rows": 2869,
+        "n_valuenum": 2859,
+        "p01": 0.20000000298023224,
+        "median": 1.100000023841858,
+        "p99": 50.4779991149903,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 50912,
+        "label": "Creatinine",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 4319091,
+        "n_valuenum": 4317525,
+        "p01": 0.4000000059604645,
+        "median": 0.8999999761581421,
+        "p99": 7.699999809265137,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51021,
+        "label": "Creatinine, Joint Fluid",
+        "fluid": "Joint Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Joint Fluid",
+        "n_rows": 3,
+        "n_valuenum": 3,
+        "p01": 0.6180000233650208,
+        "median": 1.5,
+        "p99": 29.723999252319334,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51032,
+        "label": "Creatinine, Body Fluid",
+        "fluid": "Other Body Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Other Body Fluid",
+        "n_rows": 508,
+        "n_valuenum": 497,
+        "p01": 0.20000000298023224,
+        "median": 1.2999999523162842,
+        "p99": 92.28000000000014,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51052,
+        "label": "Creatinine, Pleural",
+        "fluid": "Pleural",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Pleural",
+        "n_rows": 1842,
+        "n_valuenum": 1833,
+        "p01": 0.2320000058412552,
+        "median": 0.8999999761581421,
+        "p99": 7.304000034332295,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51067,
+        "label": "24 hr Creatinine",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 10828,
+        "n_valuenum": 10828,
+        "p01": 138.0,
+        "median": 1129.0,
+        "p99": 2668.9199999999983,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51070,
+        "label": "Albumin/Creatinine, Urine",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 71770,
+        "n_valuenum": 61969,
+        "p01": 2.0999999046325684,
+        "median": 23.899999618530273,
+        "p99": 4971.119999999995,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51073,
+        "label": "Amylase/Creatinine Ratio, Urine",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 119,
+        "n_valuenum": 118,
+        "p01": 0.20000000298023224,
+        "median": 3.6500000953674316,
+        "p99": 4552.6429833984375,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51080,
+        "label": "Creatinine Clearance",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 717,
+        "n_valuenum": 713,
+        "p01": 3.7679999160766604,
+        "median": 78.0,
+        "p99": 230.39999999999998,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51081,
+        "label": "Creatinine, Serum",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 717,
+        "n_valuenum": 714,
+        "p01": 0.4000000059604645,
+        "median": 1.0,
+        "p99": 6.361000070571901,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51082,
+        "label": "Creatinine, Urine",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 237799,
+        "n_valuenum": 237632,
+        "p01": 12.0,
+        "median": 86.0,
+        "p99": 349.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51099,
+        "label": "Protein/Creatinine Ratio",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 100387,
+        "n_valuenum": 97309,
+        "p01": 0.10000000149011612,
+        "median": 0.20000000298023224,
+        "p99": 11.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51106,
+        "label": "Urine Creatinine",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 717,
+        "n_valuenum": 714,
+        "p01": 15.0,
+        "median": 60.5,
+        "p99": 219.48000000000002,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51787,
+        "label": "Creatinine, CSF",
+        "fluid": "Cerebrospinal Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Cerebrospinal Fluid",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 51937,
+        "label": "Creatinine, Stool",
+        "fluid": "Stool",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Stool",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 51963,
+        "label": "Amylase/Creatinine Clearance",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 51977,
+        "label": "Creatinine, Blood",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 52000,
+        "label": "Urine  Creatinine",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 52024,
+        "label": "Creatinine, Whole Blood",
+        "fluid": "Blood",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 15175,
+        "n_valuenum": 15108,
+        "p01": 0.4000000059604645,
+        "median": 1.100000023841858,
+        "p99": 10.899999618530273,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 52546,
+        "label": "Creatinine",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bCreatinine\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 1273,
+        "n_valuenum": 1269,
+        "p01": 0.4000000059604645,
+        "median": 0.800000011920929,
+        "p99": 4.263999900817859,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "bilirubin": [
+      {
+        "itemid": 50838,
+        "label": "Bilirubin, Total, Ascites",
+        "fluid": "Ascites",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Ascites",
+        "n_rows": 3004,
+        "n_valuenum": 2903,
+        "p01": 0.10000000149011612,
+        "median": 1.2000000476837158,
+        "p99": 52.99000000000001,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 50885,
+        "label": "Bilirubin, Total",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 1605452,
+        "n_valuenum": 1576045,
+        "p01": 0.10000000149011612,
+        "median": 0.5,
+        "p99": 21.600000381469727,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51028,
+        "label": "Bilirubin, Total, Body Fluid",
+        "fluid": "Other Body Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Other Body Fluid",
+        "n_rows": 450,
+        "n_valuenum": 429,
+        "p01": 0.10000000149011612,
+        "median": 2.799999952316284,
+        "p99": 149.71999999999923,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51049,
+        "label": "Bilirubin, Total, Pleural",
+        "fluid": "Pleural",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Pleural",
+        "n_rows": 209,
+        "n_valuenum": 207,
+        "p01": 0.10600000157952309,
+        "median": 1.600000023841858,
+        "p99": 26.788000335693347,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51783,
+        "label": "Bilirubin, Total, CSF",
+        "fluid": "Cerebrospinal Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Cerebrospinal Fluid",
+        "n_rows": 4,
+        "n_valuenum": 3,
+        "p01": 0.10200000151991845,
+        "median": 0.20000000298023224,
+        "p99": 0.3960000059008598,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51812,
+        "label": "Bilirubin, Total, Joint Fluid",
+        "fluid": "Joint Fluid",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Joint Fluid",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 51932,
+        "label": "Bilirubin, Total, Stool",
+        "fluid": "Stool",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Stool",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 53089,
+        "label": "Bilirubin, Total",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bBilirubin\\b.*\\bTotal\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 69,
+        "n_valuenum": 69,
+        "p01": 0.268000009059906,
+        "median": 0.699999988079071,
+        "p99": 2.8480000495910547,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "wbc": [
+      {
+        "itemid": 51300,
+        "label": "WBC Count",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bWBC\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 29574,
+        "n_valuenum": 29549,
+        "p01": 1.6480000352859516,
+        "median": 5.699999809265137,
+        "p99": 16.700000762939453,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51301,
+        "label": "White Blood Cells",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "White Blood Cells?"
+        ],
+        "decision": "keep",
+        "n_rows": 4157284,
+        "n_valuenum": 4145900,
+        "p01": 0.699999988079071,
+        "median": 7.599999904632568,
+        "p99": 29.5,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51516,
+        "label": "WBC",
+        "fluid": "Urine",
+        "category": "Hematology",
+        "matched": [
+          "\\bWBC\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 600831,
+        "n_valuenum": 443319,
+        "p01": 0.0,
+        "median": 3.0,
+        "p99": 162.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51517,
+        "label": "WBC Casts",
+        "fluid": "Urine",
+        "category": "Hematology",
+        "matched": [
+          "\\bWBC\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 702,
+        "n_valuenum": 448,
+        "p01": 1.0,
+        "median": 3.0,
+        "p99": 41.52999999999997,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51518,
+        "label": "WBC Clumps",
+        "fluid": "Urine",
+        "category": "Hematology",
+        "matched": [
+          "\\bWBC\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Urine",
+        "n_rows": 23423,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 51755,
+        "label": "White Blood Cells",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "White Blood Cells?"
+        ],
+        "decision": "keep",
+        "n_rows": 546,
+        "n_valuenum": 543,
+        "p01": 2.9000000953674316,
+        "median": 8.0,
+        "p99": 19.948000602722193,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51756,
+        "label": "White Blood Cells",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "White Blood Cells?"
+        ],
+        "decision": "keep",
+        "n_rows": 17,
+        "n_valuenum": 17,
+        "p01": 2.5320000076293945,
+        "median": 7.599999904632568,
+        "p99": 14.84400032043457,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 52407,
+        "label": "WBC",
+        "fluid": "Stool",
+        "category": "Hematology",
+        "matched": [
+          "\\bWBC\\b"
+        ],
+        "decision": "exclude",
+        "reason": "fluid=Stool",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      }
+    ],
+    "ph": [
+      {
+        "itemid": 50820,
+        "label": "pH",
+        "fluid": "Blood",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 754141,
+        "n_valuenum": 753699,
+        "p01": 7.079999923706055,
+        "median": 7.380000114440918,
+        "p99": 7.539999961853027,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 50831,
+        "label": "pH",
+        "fluid": "Other Body Fluid",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 7234,
+        "n_valuenum": 7167,
+        "p01": 6.690000057220459,
+        "median": 7.440000057220459,
+        "p99": 7.793400039672853,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51094,
+        "label": "pH",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 13158,
+        "n_valuenum": 13147,
+        "p01": 1.0,
+        "median": 6.0,
+        "p99": 9.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51491,
+        "label": "pH",
+        "fluid": "Urine",
+        "category": "Hematology",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 843483,
+        "n_valuenum": 842937,
+        "p01": 5.0,
+        "median": 6.0,
+        "p99": 8.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 52041,
+        "label": "pH",
+        "fluid": "Fluid",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 52045,
+        "label": "pH, Urine",
+        "fluid": "Urine",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 52730,
+        "label": "pH",
+        "fluid": "Urine",
+        "category": "Chemistry",
+        "matched": [
+          "\\bpH\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 1715,
+        "n_valuenum": 1713,
+        "p01": 5.0,
+        "median": 6.0,
+        "p99": 8.5,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ],
+    "pao2": [
+      {
+        "itemid": 50821,
+        "label": "pO2",
+        "fluid": "Blood",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpO2\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 698483,
+        "n_valuenum": 698099,
+        "p01": 26.0,
+        "median": 99.0,
+        "p99": 449.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 50832,
+        "label": "pO2, Body Fluid",
+        "fluid": "Other Body Fluid",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpO2\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 2,
+        "n_valuenum": 2,
+        "p01": 133.08,
+        "median": 137.0,
+        "p99": 140.92,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 52042,
+        "label": "pO2",
+        "fluid": "Fluid",
+        "category": "Blood Gas",
+        "matched": [
+          "\\bpO2\\b"
+        ],
+        "decision": "exclude",
+        "reason": "replaced by arterial chartevents item (F9)",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      }
+    ],
+    "platelet": [
+      {
+        "itemid": 51240,
+        "label": "Large Platelets",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bPlatelets\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 6157,
+        "n_valuenum": 5,
+        "p01": 1.08,
+        "median": 3.0,
+        "p99": 8.0,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51264,
+        "label": "Platelet Clumps",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bPlatelet\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 329,
+        "n_valuenum": 2,
+        "p01": 1.07,
+        "median": 4.5,
+        "p99": 7.93,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 51265,
+        "label": "Platelet Count",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bPlatelet\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 4214048,
+        "n_valuenum": 4197870,
+        "p01": 16.0,
+        "median": 219.0,
+        "p99": 637.0,
+        "quantiles_from": "uniform sample of 200,000",
+        "review": false
+      },
+      {
+        "itemid": 51266,
+        "label": "Platelet Smear",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bPlatelet\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 317261,
+        "n_valuenum": 11,
+        "p01": 0.0,
+        "median": 0.0,
+        "p99": 61.10000000000001,
+        "quantiles_from": "all values",
+        "review": false
+      },
+      {
+        "itemid": 52142,
+        "label": "Mean Platelet Volume",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bPlatelet\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 52159,
+        "label": "Platelet Aggregation",
+        "fluid": "Blood",
+        "category": "Hematology",
+        "matched": [
+          "\\bPlatelet\\b"
+        ],
+        "decision": "exclude",
+        "n_rows": 0,
+        "n_valuenum": 0,
+        "review": false
+      },
+      {
+        "itemid": 53189,
+        "label": "Platelet Count",
+        "fluid": "Blood",
+        "category": "Chemistry",
+        "matched": [
+          "\\bPlatelet\\b"
+        ],
+        "decision": "keep",
+        "n_rows": 17,
+        "n_valuenum": 17,
+        "p01": 87.8,
+        "median": 248.0,
+        "p99": 423.12,
+        "quantiles_from": "all values",
+        "review": false
+      }
+    ]
+  },
+  "_about": {
+    "status": "confirmed",
+    "how_to_confirm": "check every entry (esp. review: true), set decision keep/exclude, delete the review flags (or set them to false), save as itemid_map_mimic4.json and commit it",
+    "d_items": "d_items.csv.gz",
+    "d_labitems": "d_labitems.csv.gz",
+    "with_counts": true
+  }
+}
